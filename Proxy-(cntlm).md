@@ -17,3 +17,4 @@ Add following lines to `~/.subversion/servers`:
     http-proxy-host = localhost
     http-proxy-port = 3128
 
+Installation under `root` has another small trouble: `ebuild` uses config from `/usr/portage/distfiles/svn-src/.subversion`, so you should edit not only `/root/.subversion/servers` but also `/usr/portage/distfiles/svn-src/.subversion/servers`.
