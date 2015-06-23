@@ -27,7 +27,7 @@ Installation is simple:
 ## Localization (Russification)
 ``/etc/make.conf``
 
-    USE="unicode"
+    USE="nls unicode"
     LINGUAS="en ru"
 
 ***
